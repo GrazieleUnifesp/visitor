@@ -1,18 +1,9 @@
 public class RelatorioA implements Relatorio {
 
-    @Override
-    public void gerarHTML() {
-        System.out.println("Relatorio A em HTML");
-    }
+    private String dados = "Dados do Relatorio A";
 
-    @Override
-    public void gerarXML() {
-        System.out.println("Relatorio A em XML");
-    }
-
-    @Override
-    public void gerarPlanilha() {
-        System.out.println("Relatorio A em Planilha");
+    public String getDados() {
+        return dados;
     }
 
     @Override

@@ -4,14 +4,16 @@ public class Main {
         Relatorio r1 = new RelatorioA();
         Relatorio r2 = new RelatorioB();
 
-        // Ainda usando métodos antigos
-        r1.gerarHTML();
-        r2.gerarXML();
-
-        // Novo formato via Visitor
         Visitor pdf = new GeradorPDF();
+        Visitor html = new GeradorHTML();
+        Visitor xml = new GeradorXML();
+        Visitor planilha = new GeradorPlanilha();
 
         r1.aceitar(pdf);
+        r1.aceitar(html);
+        r1.aceitar(xml);
+
+        r2.aceitar(planilha);
         r2.aceitar(pdf);
     }
 }
