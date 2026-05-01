@@ -1,6 +1,8 @@
 public interface Relatorio {
-    void gerarPDF();
     void gerarHTML();
     void gerarXML();
     void gerarPlanilha();
+
+    // Novo método do Visitor
+    void aceitar(Visitor visitor);
 }

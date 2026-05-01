@@ -1,11 +1,6 @@
 public class RelatorioB implements Relatorio {
 
     @Override
-    public void gerarPDF() {
-        System.out.println("Relatorio B em PDF");
-    }
-
-    @Override
     public void gerarHTML() {
         System.out.println("Relatorio B em HTML");
     }
@@ -18,5 +13,10 @@ public class RelatorioB implements Relatorio {
     @Override
     public void gerarPlanilha() {
         System.out.println("Relatorio B em Planilha");
+    }
+
+    @Override
+    public void aceitar(Visitor visitor) {
+        visitor.visitarRelatorioB(this);
     }
 }
